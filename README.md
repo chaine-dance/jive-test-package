@@ -1,6 +1,5 @@
 # @chaine.dance/jive-test-package
 
-The one throwaway package Jive's package provisioning is tested with, reused for every test run. Its deploy
-(`jive.library.provisionWithJive`) runs `jive login --cicd`, then `jive provision connector-package-registry
-@chaine.dance/jive-test-package`, right before publishing; the jive-sh organization's configured implementation is npm. It has no other
-purpose; don't depend on it.
+The one throwaway package Jive's package provisioning is tested with, reused for every test run. Built with
+jive-abstract-library 0.35.0, its deploy only stamps, packs and publishes it: the npm package is created, and its trusted
+publisher set, when the organization deploys, not in this package's pipeline. It has no other purpose; don't depend on it.
